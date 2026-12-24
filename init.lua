@@ -37,6 +37,7 @@ require("lazy").setup({
 	require("plugins.noice"),
 	require("plugins.render-markdown"),
 	require("plugins.trouble"),
+	require("plugins.project"),
 	-- Git
 	require("plugins.gitsigns"),
 	-- Test and debug

@@ -16,7 +16,7 @@ vim.opt.joinspaces = false
 -- Display and line numbers
 -- =============================================================================
 vim.opt.breakindent = true
-vim.opt.colorcolumn = "80"
+vim.opt.colorcolumn = "100"
 vim.opt.cursorline = true
 vim.opt.linebreak = true
 vim.opt.number = true
@@ -26,7 +26,7 @@ vim.opt.scrolloff = 4
 vim.opt.signcolumn = "yes:1"
 vim.opt.sidescrolloff = 4
 vim.opt.showbreak = "↳ "
-vim.opt.textwidth = 80
+vim.opt.textwidth = 100
 vim.opt.wrap = false
 
 -- =============================================================================

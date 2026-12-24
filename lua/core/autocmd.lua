@@ -27,6 +27,25 @@ vim.api.nvim_create_autocmd("FileType", {
 })
 
 -- =============================================================================
+-- Terminal
+-- =============================================================================
+-- Enter terminal-job mode when focusing a terminal buffer
+vim.api.nvim_create_autocmd({ "BufEnter", "WinEnter" }, {
+	callback = function(args)
+		if vim.bo[args.buf].buftype == "terminal" then
+			local win = vim.api.nvim_get_current_win()
+
+			-- Defer so other enter handlers cannot override terminal mode
+			vim.schedule(function()
+				if vim.api.nvim_get_current_win() == win then
+					vim.cmd("startinsert")
+				end
+			end)
+		end
+	end,
+})
+
+-- =============================================================================
 -- Filetype indentation
 -- =============================================================================
 -- GDScript: TAB indentation. GDScript's style guide uses tabs, the Godot
